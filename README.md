@@ -29,8 +29,8 @@ I wanted one small program that answers the simple questions: how much did my SS
 <tr>
 <td><img src="res/readme/settings.png" alt="Settings: the limits that raise an alert, the drives to watch and how it measures"></td>
 <td valign="top">
-<img src="res/readme/alert.png" alt="An alert: a program is writing a lot, against your limit"><br><br>
-<img src="res/readme/alert_drive.png" alt="An alert from the drive itself: it reports a problem">
+<img src="res/readme/alert.png?v=2" alt="An alert: a program is writing a lot, against your limit"><br><br>
+<img src="res/readme/alert_drive.png?v=2" alt="An alert from the drive itself: it reports a problem">
 </td>
 </tr>
 </table>
